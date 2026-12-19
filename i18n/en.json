@@ -1,0 +1,8 @@
+[
+  "--install` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site. The app's source is in",
+  "` sets up webship-js with the step pack @webship-js/shadcn-ui-steps on such an app: its steps",
+  "`bash cmd-tools-testing.sh",
+  "container of its own, with `bash cmd-shadcn-ui-project.sh",
+  "runs, and its production build served by Vite's own preview server at https://"
+]
